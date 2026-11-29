@@ -28,6 +28,7 @@ I'm a builder at heart: I take ideas from zero to a shipped MVP, put them in fro
 | --- | --- | --- |
 | [🎓&nbsp;CEDT&nbsp;Hub](https://github.com/itertius/cedt-portal) | One login for every CEDT platform, with deadlines, announcements, and an AI assistant for schedule and notes. [Live](https://hub.witsanupong-kolakul.com) | Next.js, PostgreSQL, Drizzle, Better Auth, Claude API, Vercel |
 | [🏋️&nbsp;ai&#8209;for&#8209;thai](https://github.com/itertius/ai-for-thai) | Real-time AI coaching for squat, deadlift, and bench press form, with spoken Thai feedback | MediaPipe, Pathumma LLM, VAJA TTS |
+| [🍅&nbsp;AI&nbsp;Builders&nbsp;5](https://github.com/itertius/AIB5-Tomato-Disease) | Tomato leaf disease classifier (10 classes) built in the AI Builders program, deployed as a Streamlit app with webcam and image upload | PyTorch, MobileNetV2, Streamlit |
 | [🛰️&nbsp;Cansat2025](https://github.com/itertius/Cansat2025) | Ground station, deployment system, and flight software for the Thailand CANSAT–ROCKET Competition 2025 | Embedded C/C++, Python |
 
 ## 🛠️ Tech Stack
