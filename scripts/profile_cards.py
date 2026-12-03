@@ -81,11 +81,11 @@ def langs(u):
     body += f'<clipPath id="c"><rect x="24" y="52" width="342" height="8" rx="4"/></clipPath><g clip-path="url(#c)">{bar}</g>'
     for i, (name, (size, color)) in enumerate(items):
         col, row = i % 2, i // 2
-        px, py = 30 + col * 175, 92 + row * 26
+        px, py = 30 + col * 175, 100 + row * 36
         body += (f'<circle cx="{px}" cy="{py-4}" r="5" fill="{color}"/>'
                  f'<text x="{px+12}" y="{py}" font-family="{FONT}" font-size="12" fill="{TEXT}">{escape(name)}'
                  f'<tspan fill="{MUTED}"> {100*size/s:.1f}%</tspan></text>')
-    return card(390, 92 + 3 * 26 + 6, "Top languages", body, "Top languages")
+    return card(390, 70 + 6 * 26 + 6, "Top languages", body, "Top languages")
 
 RAMP = [LINE, "#4a3118", "#885024", "#c46a28", ACCENT]
 MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
