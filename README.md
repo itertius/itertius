@@ -1,8 +1,10 @@
 <div align="center">
+  <img src="https://github.com/itertius/itertius/raw/main/assets/orbit-banner.svg" alt="Witsanupong Kolakul: software, startups, space technology" width="100%" />
   <h1>👋 Hey, I'm Witsanupong</h1>
+  <img src="https://readme-typing-svg.demolab.com?font=Manrope&weight=700&size=20&duration=3200&pause=900&color=FB923C&center=true&vCenter=true&width=640&height=40&lines=Building+startups.;Shipping+software+to+real+users.;AI-native+products+%2B+MCP+agents.;Learning+mid-orbit+%F0%9F%9B%B0%EF%B8%8F" alt="Typing intro" />
   <p>
-    <img src="https://img.shields.io/badge/Computer%20Engineering%20Student-Chulalongkorn%20University-DE5C8E?style=for-the-badge&logo=python&logoColor=white" alt="Student Badge" />
-    <img src="https://img.shields.io/badge/Focus-AI%20%7C%20Computer%20Vision%20%7C%20DevOps%20%7C%20Space%20Tech-blue?style=for-the-badge&logo=react&logoColor=white" alt="Focus Badge" />
+    <img src="https://img.shields.io/badge/Computer%20Engineering%20Student-Chulalongkorn%20University-131d33?style=for-the-badge&logo=python&logoColor=fb923c" alt="Student Badge" />
+    <img src="https://img.shields.io/badge/Focus-Startup%20%7C%20Full--Stack%20%7C%20AI%20%7C%20Space%20Tech-fb923c?style=for-the-badge&logo=react&logoColor=1a0d02" alt="Focus Badge" />
   </p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github.com/itertius/itertius/raw/output/github-snake-dark.svg">
@@ -13,14 +15,14 @@
 
 ## 🚀 About Me
 
-I'm a builder at heart: I take ideas from zero to a shipped MVP, put them in front of real users, and iterate fast.
+I'm a software developer building toward a startup. I take an idea from zero to a shipped product, put it in front of real users, and keep iterating on what they tell me.
 
-- 🏗️ **Zero to one:** scoping, building, and deploying MVPs end to end, from first commit to production on Vercel.
+- 🏗️ **Full-stack, end to end:** I scope, build, and deploy products myself, from first commit to production on Vercel, with Next.js, TypeScript, and Postgres.
 - 🤝 **SaphanVC:** building products with the SaphanVC team, where we ship, measure, and repeat.
-- 🤖 **AI-native products:** LLM features, computer vision, and Thai NLP built into apps people use, not just notebooks.
-- 🛰️ **Hard tech roots:** CanSat flight software, ESP32 IoT, and PCB design in KiCad.
+- 🤖 **AI-native products:** LLM features, MCP servers, and computer vision built into apps people actually use, not just notebooks.
+- 🚢 **Ship fast, learn faster:** small MVPs, real users, quick iterations.
 
-🎯 **Goal:** find a problem worth solving, ship the smallest thing that solves it, and grow it into a company.
+🎯 **Goal:** build and launch a software startup. I'm looking for a problem people really have, and I'll keep shipping and learning until one product earns its place and grows into a company.
 
 ## 🌟 Featured Projects
 
@@ -33,6 +35,28 @@ I'm a builder at heart: I take ideas from zero to a shipped MVP, put them in fro
 | [🍅&nbsp;AI&nbsp;Builders&nbsp;5](https://github.com/itertius/AIB5-Tomato-Disease) | ✅&nbsp;Ended | Tomato leaf disease classifier (10 classes) built in the AI Builders program, deployed as a Streamlit app with webcam and image upload | PyTorch, MobileNetV2, Streamlit |
 | [🛰️&nbsp;Cansat2025](https://github.com/itertius/Cansat2025) | ✅&nbsp;Ended | Ground station, deployment system, and flight software for the Thailand CANSAT–ROCKET Competition 2025 | Embedded C/C++, Python |
 
+## 📡 Mission Control
+
+<p align="center">
+  <img height="190" src="https://github.com/itertius/itertius/raw/main/assets/stats-card.svg" alt="GitHub stats" />
+  <img height="190" src="https://github.com/itertius/itertius/raw/main/assets/langs-card.svg" alt="Top languages" />
+</p>
+<p align="center">
+  <img src="https://github.com/itertius/itertius/raw/main/assets/contrib-graph.svg" alt="Contribution graph" width="100%" />
+</p>
+<p align="center">
+  <img src="https://github.com/itertius/itertius/raw/main/assets/orbit-status.svg" alt="Orbit status: ISS position, next launch, last ship" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=itertius&hide_border=true&background=02040A&ring=FB923C&fire=FB923C&currStreakNum=EEF2FF&currStreakLabel=FB923C&sideNums=EEF2FF&sideLabels=B8C2DA&dates=B8C2DA" alt="Streak stats" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/last-commit/itertius/jot-agent?style=flat-square&label=last%20launch&labelColor=131d33&color=fb923c" alt="Last commit" />
+  <img src="https://img.shields.io/github/followers/itertius?style=flat-square&labelColor=131d33&color=fb923c" alt="Followers" />
+  <img src="https://komarev.com/ghpvc/?username=itertius&label=Visitors&style=flat-square&labelColor=131d33&color=fb923c" alt="Profile views" />
+</p>
+
 ## 🛠️ Tech Stack
 
 **Languages**
@@ -43,7 +67,6 @@ I'm a builder at heart: I take ideas from zero to a shipped MVP, put them in fro
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="48" alt="JavaScript" title="JavaScript"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="48" alt="C" title="C"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="48" alt="C++" title="C++"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/lua/lua-original.svg" height="48" alt="Lua" title="Lua"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="48" alt="PostgreSQL" title="PostgreSQL"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/latex/latex-original.svg" height="48" alt="LaTeX" title="LaTeX"/>
 </p>
@@ -110,9 +133,9 @@ I'm a builder at heart: I take ideas from zero to a shipped MVP, put them in fro
 
 <p>
   <a href="mailto:contact@witsanupong-kolakul.com" title="contact@witsanupong-kolakul.com"><img src="https://github.com/itertius/itertius/raw/main/assets/email-badge.svg" alt="Email: contact@witsanupong-kolakul.com"/></a>
-  <a href="https://www.instagram.com/iterriuss/"><img src="https://img.shields.io/badge/Instagram-@iterriuss-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram Badge"/></a>
-  <a href="https://www.witsanupong-kolakul.com"><img src="https://img.shields.io/badge/Portfolio-Visit%20Online-blue?style=for-the-badge&logo=react&logoColor=white" alt="Portfolio Badge"/></a>
-  <a href="https://drive.google.com/file/d/1n-RVCBaH7wLThMmjzPJRKtkEWH8IznSF/view?usp=sharing"><img src="https://img.shields.io/badge/CV-Download-green?style=for-the-badge&logo=adobe&logoColor=white" alt="CV Badge"/></a>
+  <a href="https://www.instagram.com/iterriuss/"><img src="https://img.shields.io/badge/Instagram-@iterriuss-131d33?style=for-the-badge&logo=instagram&logoColor=fb923c" alt="Instagram Badge"/></a>
+  <a href="https://www.witsanupong-kolakul.com"><img src="https://img.shields.io/badge/My%20Website-Visit%20Online-fb923c?style=for-the-badge&logo=react&logoColor=1a0d02" alt="My Website Badge"/></a>
+  <a href="https://drive.google.com/file/d/1n-RVCBaH7wLThMmjzPJRKtkEWH8IznSF/view?usp=sharing"><img src="https://img.shields.io/badge/CV-Download-131d33?style=for-the-badge&logo=adobe&logoColor=fb923c" alt="CV Badge"/></a>
 </p>
 
 ---

@@ -19,8 +19,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+            dist/github-snake.svg?color_snake=%23c2410c&color_dots=%23d3dbec,%23f6c9a3,%23f0a062,%23e07c2e,%23c2410c&color_background=%23eef2f9
+            dist/github-snake-dark.svg?color_snake=%23fb923c&color_dots=%23131d33,%234a3118,%23885024,%23c46a28,%23fb923c&color_background=%2302040a
             dist/ocean.gif?color_snake=orange&color_dots=#bfd6f6,#8dbdff,#64a1f4,#4b91f1,#3c7dd9&color_background=#aaaaaa
 
       - name: Deploy to GitHub Pages
