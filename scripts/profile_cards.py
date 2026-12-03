@@ -1,4 +1,4 @@
-"""Generate orbit-themed stats and top-languages SVG cards from the GitHub GraphQL API."""
+"""Generate dark-themed stats and top-languages SVG cards from the GitHub GraphQL API."""
 import json, os, sys, urllib.request
 from html import escape
 
@@ -60,7 +60,7 @@ def stats(u):
         body += (f'<circle cx="30" cy="{y-4}" r="3" fill="{ACCENT}"/>'
                  f'<text x="44" y="{y}" font-family="{FONT}" font-size="13" fill="{MUTED}">{escape(k)}</text>'
                  f'<text x="360" y="{y}" font-family="{FONT}" font-size="13" font-weight="700" fill="{TEXT}" text-anchor="end">{v}</text>')
-    return card(390, 70 + len(rows) * 26 + 6, "Mission stats", body, "GitHub stats")
+    return card(390, 70 + len(rows) * 26 + 6, "GitHub stats", body, "GitHub stats")
 
 def langs(u):
     tot = {}
@@ -117,7 +117,7 @@ def graph(u):
     lx = w - x0 - 5 * (cell + gap)
     for i, c in enumerate(RAMP):
         body += f'<rect x="{lx + i*(cell+gap)}" y="{h-23}" width="{cell}" height="{cell}" rx="2" fill="{c}"/>'
-    return card(w, h, "Flight log", body, title)
+    return card(w, h, "Contributions", body, title)
 
 def fetch(url):
     try:
@@ -149,7 +149,7 @@ def orbit(u):
                  f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4" fill="{ACCENT}"/>')
         iss_txt = f'{iss["latitude"]:.1f}\u00b0, {iss["longitude"]:.1f}\u00b0 \u00b7 {iss["altitude"]:.0f} km \u00b7 {iss["velocity"]:,.0f} km/h'
     else:
-        iss_txt = "signal lost"
+        iss_txt = "unavailable"
     rows = [("ISS position", iss_txt)]
     nowz = now.strftime("%Y-%m-%dT%H:%M:%SZ")
     L = fetch(f"https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=1&mode=list&ordering=net&net__gte={nowz}")
@@ -169,7 +169,7 @@ def orbit(u):
         body += (f'<text x="410" y="{y}" font-family="{FONT}" font-size="11" fill="{MUTED}" letter-spacing="1">{escape(k.upper())}</text>'
                  f'<text x="410" y="{y+20}" font-family="{FONT}" font-size="13" font-weight="700" fill="{TEXT}">{escape(v)}</text>')
     body += f'<text x="{w-24}" y="{h-10}" font-family="{FONT}" font-size="10" fill="{MUTED}" text-anchor="end">updated {now.strftime("%Y-%m-%d %H:%M")} UTC</text>'
-    return card(w, h, "Orbit status", body, "Orbit status: ISS position, next launch, last ship")
+    return card(w, h, "Space right now", body, "Space right now: ISS position, next launch, last ship")
 
 if __name__ == "__main__":
     u = gql()

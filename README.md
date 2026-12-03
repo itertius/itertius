@@ -1,16 +1,11 @@
 <div align="center">
   <img src="https://github.com/itertius/itertius/raw/main/assets/orbit-banner.svg" alt="Witsanupong Kolakul: software, startups, space technology" width="100%" />
   <h1>👋 Hey, I'm Witsanupong</h1>
-  <img src="https://readme-typing-svg.demolab.com?font=Manrope&weight=700&size=20&duration=3200&pause=900&color=FB923C&center=true&vCenter=true&width=640&height=40&lines=Building+startups.;Shipping+software+to+real+users.;AI-native+products+%2B+MCP+agents.;Learning+mid-orbit+%F0%9F%9B%B0%EF%B8%8F" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Manrope&weight=700&size=20&duration=3200&pause=900&color=FB923C&center=true&vCenter=true&width=640&height=40&lines=Building+startups.;Shipping+software+to+real+users.;AI+products+and+MCP+agents." alt="Typing intro" />
   <p>
     <img src="https://img.shields.io/badge/Computer%20Engineering%20Student-Chulalongkorn%20University-131d33?style=for-the-badge&logo=python&logoColor=fb923c" alt="Student Badge" />
     <img src="https://img.shields.io/badge/Focus-Startup%20%7C%20Full--Stack%20%7C%20AI%20%7C%20Space%20Tech-fb923c?style=for-the-badge&logo=react&logoColor=1a0d02" alt="Focus Badge" />
   </p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/itertius/itertius/raw/output/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://github.com/itertius/itertius/raw/output/github-snake.svg">
-    <img src="https://github.com/itertius/itertius/raw/output/github-snake.svg" alt="Snake Animation" />
-  </picture>
 </div>
 
 ## 🚀 About Me
@@ -35,7 +30,7 @@ I'm a software developer building toward a startup. I take an idea from zero to 
 | [🍅&nbsp;AI&nbsp;Builders&nbsp;5](https://github.com/itertius/AIB5-Tomato-Disease) | ✅&nbsp;Ended | Tomato leaf disease classifier (10 classes) built in the AI Builders program, deployed as a Streamlit app with webcam and image upload | PyTorch, MobileNetV2, Streamlit |
 | [🛰️&nbsp;Cansat2025](https://github.com/itertius/Cansat2025) | ✅&nbsp;Ended | Ground station, deployment system, and flight software for the Thailand CANSAT–ROCKET Competition 2025 | Embedded C/C++, Python |
 
-## 📡 Mission Control
+## 📊 Stats
 
 <p align="center">
   <img height="190" src="https://github.com/itertius/itertius/raw/main/assets/stats-card.svg" alt="GitHub stats" />
@@ -45,14 +40,14 @@ I'm a software developer building toward a startup. I take an idea from zero to 
   <img src="https://github.com/itertius/itertius/raw/main/assets/contrib-graph.svg" alt="Contribution graph" width="100%" />
 </p>
 <p align="center">
-  <img src="https://github.com/itertius/itertius/raw/main/assets/orbit-status.svg" alt="Orbit status: ISS position, next launch, last ship" />
+  <img src="https://github.com/itertius/itertius/raw/main/assets/orbit-status.svg" alt="Space right now: ISS position, next launch, last ship" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=itertius&hide_border=true&background=02040A&ring=FB923C&fire=FB923C&currStreakNum=EEF2FF&currStreakLabel=FB923C&sideNums=EEF2FF&sideLabels=B8C2DA&dates=B8C2DA" alt="Streak stats" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/last-commit/itertius/jot-agent?style=flat-square&label=last%20launch&labelColor=131d33&color=fb923c" alt="Last commit" />
+  <img src="https://img.shields.io/github/last-commit/itertius/jot-agent?style=flat-square&label=last%20commit&labelColor=131d33&color=fb923c" alt="Last commit" />
   <img src="https://img.shields.io/github/followers/itertius?style=flat-square&labelColor=131d33&color=fb923c" alt="Followers" />
   <img src="https://komarev.com/ghpvc/?username=itertius&label=Visitors&style=flat-square&labelColor=131d33&color=fb923c" alt="Profile views" />
 </p>
@@ -140,4 +135,4 @@ I'm a software developer building toward a startup. I take an idea from zero to 
 
 ---
 
-<p align="center">📦 Ship it. 🚀 Launch it. 🛰️ Learn mid-orbit!</p>
+<p align="center">Build it. Ship it. Learn from the people using it.</p>
