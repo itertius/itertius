@@ -40,7 +40,7 @@ I'm a software developer building toward a startup. I take an idea from zero to 
   <img src="https://github.com/itertius/itertius/raw/main/assets/contrib-graph.svg?v=2" alt="Contribution graph" width="100%" />
 </p>
 <p align="center">
-  <img src="https://github.com/itertius/itertius/raw/main/assets/orbit-status.svg?v=2" alt="Space right now: ISS position, next launch, last ship" />
+  <img src="https://github.com/itertius/itertius/raw/main/assets/orbit-status.svg?v=3" alt="Space right now: ISS ground track on a world map, next launch, last ship" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=itertius&hide_border=true&background=02040A&ring=FB923C&fire=FB923C&currStreakNum=EEF2FF&currStreakLabel=FB923C&sideNums=EEF2FF&sideLabels=B8C2DA&dates=B8C2DA" alt="Streak stats" />
