@@ -130,7 +130,7 @@ I'm a software developer building toward a startup. I take an idea from zero to 
   <a href="mailto:contact@witsanupong-kolakul.com" title="contact@witsanupong-kolakul.com"><img src="https://github.com/itertius/itertius/raw/main/assets/email-badge.svg" alt="Email: contact@witsanupong-kolakul.com"/></a>
   <a href="https://www.instagram.com/iterriuss/"><img src="https://img.shields.io/badge/Instagram-@iterriuss-131d33?style=for-the-badge&logo=instagram&logoColor=fb923c" alt="Instagram Badge"/></a>
   <a href="https://www.witsanupong-kolakul.com"><img src="https://img.shields.io/badge/My%20Website-Visit%20Online-fb923c?style=for-the-badge&logo=react&logoColor=1a0d02" alt="My Website Badge"/></a>
-  <a href="https://drive.google.com/file/d/1n-RVCBaH7wLThMmjzPJRKtkEWH8IznSF/view?usp=sharing"><img src="https://img.shields.io/badge/CV-Download-131d33?style=for-the-badge&logo=adobe&logoColor=fb923c" alt="CV Badge"/></a>
+  <a href="https://drive.google.com/file/d/1mc15BqRXz_1fNN11ofXpIrmnNmKEdiIF/view?usp=sharing"><img src="https://img.shields.io/badge/CV-Download-131d33?style=for-the-badge&logo=adobe&logoColor=fb923c" alt="CV Badge"/></a>
 </p>
 
 ---
