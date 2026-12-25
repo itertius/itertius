@@ -1,6 +1,7 @@
 <div align="center">
   <img src="https://github.com/itertius/itertius/raw/main/assets/orbit-banner.svg" alt="Witsanupong Kolakul: software, startups, space technology" width="100%" />
   <h1>👋 Hey, I'm Witsanupong</h1>
+  <p><b>Witsanupong Kolakul (วิษณุพงศ์ โกลากุล)</b> · Tetae (เตเต้)</p>
   <img src="https://readme-typing-svg.demolab.com?font=Manrope&weight=700&size=20&duration=3200&pause=900&color=FB923C&center=true&vCenter=true&width=640&height=40&lines=Building+startups.;Shipping+software+to+real+users.;AI+products+and+MCP+agents." alt="Typing intro" />
   <p>
     <img src="https://img.shields.io/badge/Computer%20Engineering%20Student-Chulalongkorn%20University-131d33?style=for-the-badge&logo=python&logoColor=fb923c" alt="Student Badge" />
